@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 5 - Layout</title>
+    <link rel="stylesheet" href="CSS/layout.css">
+</head>
+<body>
+    <div class="header">
+        <div class="headerimg">
+            <img src="gambar/4.png" alt="" width="20%">
+        </div>
+        <div>
+            <h1 class="headername">eaJ Official Store</h1>
+        </div>
+    </div>
+    <!--navbar-->
+    <div class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#shop">Shop</a>
+    </div>
+    <!--main content-->
+    <div class="row">
+        <!--sidebar-->
+        <div class="column side">
+            <h2>Streaming Platform</h2>
+            <ul class="list">
+                <li><a href="https://www.youtube.com/channel/UCrOUYIN9rbYaWFs68vAtaZA" target="_blank"><img src="gambar/youtube.png" alt="" width="20px"></a></li>
+                <li><a href="https://open.spotify.com/intl-id/artist/0kX41bvrBQtgqSEXbmTzMN?si=eJhYR1M6RtGgHiyCuv74Qg&nd=1&dlsi=3f34ff68a9a2437b" target="_blank"><img src="gambar/spotify.png" alt="" width="20px"></a></li>
+                <li><a href="https://www.instagram.com/eajpark/" target="_blank"><img src="gambar/instagram.png" alt="" width="20px"></a></li>
+                <li><a href="https://www.tiktok.com/@eajpark" target="_blank"><img src="gambar/tik-tok.png" alt="" width="20px"></a></li>
+                <li><a href="https://music.apple.com/us/artist/eaj/1541573787" target="_blank"><img src="gambar/wave-sound.png" alt="" width="20px"></a></li>
+            </ul>
+            <div class="music">
+                <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/2d6Gwr57JkedzGJQlYgXuZ?utm_source=generator&theme=0" width="100%" height="500" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+        </div>
+        <!--main content-->
+        <div class="column middle" id="home">
+            <div id="home">
+                <h1>eaJ Official Store</h1>
+                <p>Selamat datang di eaJ Official Store, tempat di mana Anda dapat menemukan berbagai merchandise eksklusif dari eaJ. Kami menyediakan berbagai produk berkualitas tinggi yang dirancang dengan cinta untuk para penggemar setia eaJ. Dari pakaian hingga aksesori, setiap item di toko kami mencerminkan gaya unik dan semangat kreatif eaJ. Jelajahi koleksi kami dan temukan barang-barang yang sempurna untuk menunjukkan dukungan Anda kepada eaJ!</p>
+                <div class="merch">
+                    <div class="card">
+                        <img src="https://hitpay-production.s3.ap-southeast-1.amazonaws.com/generics/online-exclusive-cat-tee-69252274859c3.png" alt="" width="50%" class="thumb">
+                        <h5>T-shirt Cat tee</h5>
+                    </div>
+                    <div class="card">
+                        <img src="https://hitpay-production.s3.ap-southeast-1.amazonaws.com/products/eaj-jakarta-2025-trucker-hat-688863face97a.png" alt="" width="50%" class="thumb">
+                        <h5>Trucker Hat</h5>
+                    </div>
+                    <div class="card">
+                            <img src="https://storage.googleapis.com/ama-nexa/rocko/2025/11/19/516-9-150x150.webp" alt="" width="50%" class="thumb">
+                            <h5>Pin Loud Fruit</h5>
+                    </div>
+                </div>
+            </div>
+            
+            <div>
+                <h1>Tentang eaJ</h1>
+            </div>
+            <div id="about">
+                <p>Park Jae-hyung atau lebih dikenal sebagai Jae, adalah adalah musisi, penulis lagu, dan produser berdarah Korea-Amerika yang dikenal lewat warna musiknya yang emosional dan personal. Lahir pada 15 September 1992 dan besar di Amerika Serikat</p>
+                <img src="gambar/1.jpg" alt="eaJ" width="30%" class="thumb">
+            </div>
+
+            <div>
+                <h1>Shop</h1>
+                <div id="shop">
+                    <div class="card">
+                            <img src="https://hitpay-production.s3.ap-southeast-1.amazonaws.com/generics/online-exclusive-cat-tee-69252274859c3.png" alt="" width="50%" class="thumb">
+                            <h5>T-shirt Cat tee</h5>
+                    </div>
+                    <div class="card">
+                        <img src="https://hitpay-production.s3.ap-southeast-1.amazonaws.com/products/eaj-jakarta-2025-trucker-hat-688863face97a.png" alt="" width="50%" class="thumb">
+                        <h5>Trucker Hat</h5>
+                    </div>
+                    <div class="card">
+                        <img src="https://storage.googleapis.com/ama-nexa/rocko/2025/11/19/516-9-150x150.webp" alt="" width="50%" class="thumb">
+                        <h5>Pin Loud Fruit</h5>
+                    </div>
+                    <div class="card">
+                        <img src="https://storage.googleapis.com/ama-nexa/rocko/2025/11/19/515-4-150x150.webp" alt="" width="50%" class="thumb">
+                        <h5>Bracelet Fishnet</h5>
+                    </div>
+                </div>
+            </div>
+            
+            
+        </div>
+        <!--sidebar course-->
+        <div class="column side">
+            <h2>Formulir Pemesanan (Pre-Order)</h2>
+            <form action="" method="post" class="form">
+                <label for="fullname">Nama Lengkap:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Masukkan Nama Lengkap"><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Masukkan Email"><br>
+
+                <label for="phone">Nomor Telepon:</label>
+                <input type="tel" id="phone" name="phone" placeholder="Masukkan Nomor Telepon"><br>
+                
+                <label for="address">Alamat:</label>
+                <textarea id="address" name="address" rows="4" cols="50" placeholder="Masukkan Alamat Lengkap"></textarea><br>
+
+                <label for="tgl">Tanggal Pembelian:</label>
+                <input type="date" id="tgl" name="tgl"><br>
+
+                <label for="product">Produk yang Dipesan:</label>
+                <select id="product" name="product">
+                    <option value="">Pilih Produk</option>
+                    <option value="product1">Keychain Ubur-Ubur</option>
+                    <option value="product2">Keychain Bunga</option>
+                    <option value="product3">Keychain Buah-buahan</option>
+                </select><br>
+
+                <label for="jumlah">Jumlah:</label>
+                <input type="number" id="jumlah" name="jumlah" min="1" max="100" required value="1"><br>
+
+                <button type="submit">Kirim Pemesanan</button>
+                <button type="reset">Batal</button>
+            </form>
+        </div>
+    </div>
+    <!--footer-->
+    <div class="footer">
+        <footer>© 2026 Dinda Nurfadhia. All rights reserved.</footer>
+    </div>
+</body>
+</html>
